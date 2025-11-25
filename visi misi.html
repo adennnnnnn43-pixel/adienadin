@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMPN 12 TANGERANG</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+    <div class="logo">SMPN 12 Tangerang</div>
+    <ul class="menu">
+        <li><a href="indeks.html">Home</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="visi misi.html">Visi Misi</a></li>
+        <li><a href="organisasi.html">Organisasi</a></li>
+        <li><a href="prestasi.html">Prestasi</a></li>
+    </ul>
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <!-- TEKS KIRI -->
+        <div class="hero-text">
+            <h1>Visi Dan Misi</h1>
+            <p>
+                Visi yang dimiliki SMP Negeri 12 Kota Tangerang diturunkan dari tujuan nasional pendidikan di Indonesia yang tercantum pada Undang-Undang Nomor 20 Tahun 2003. Adapun visi SMP Negeri 12 Kota Tangerang adalah sebagai berikut “Terwujudnya Insan Berprestasi, Berkarakter, dan Berwawasan Lingkungan yang Berakhlaqul Karimah”
+                <br><br>
+                Misi SMP Negeri 12 Kota Tangerang ditetapkan sebagai representasi dari elemen visi SMPN 12 Kota Tangerang dan elemen Profil Pelajar Pancasila. Enam misi SMPN 12 adalah:
+                <br>1. Mengembangkan proses pembelajaran yang efektif berbasis kompetensi;
+                <br>2. Melaksanakan pengembangan pendidik dan tenaga kependidikan yang profesional dan inovatif;
+                <br>3. Meningkatkan kemampuan peserta didik dalam bidang akademik dan non akademik;
+                <br>4. Menghasilkan lulusan yang berkualitas, berkepribadian, tangguh dan berdaya saing tinggi;
+                <br>5. Meningkatkan kepedulian warga sekolah terhadap lingkungan;
+                <br>6. Melaksanakan pengembangan penghayatan dan pengamalan ajaran agama, etika, moral dan karakter bangsa.
+            </p>
+        </div>
+
+        <!-- LOGO KANAN -->
+        <div class="hero-logo">
+            <img src="logo transparan.png" alt="Logo Sekolah">
+        </div>
+
+    </div>
+</section>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/6281218382050" class="wa-btn" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+</a>
+
+
+<!-- ================= STYLE ================= -->
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #110dfc;
+    color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #eee;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ffbe32;
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    background: url("cover.jpeg") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+
+    /* ⭐ Tambahan agar isi tidak ketutupan navbar */
+    padding-top: 120px;
+}
+
+/* Overlay */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        120deg,
+        rgba(0, 0, 50, 0.75),
+        rgba(0, 0, 0, 0.6)
+    );
+    backdrop-filter: blur(2px);
+}
+
+/* ================= HERO (TEKS + LOGO) ================= */
+.hero-content {
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding-right: 60px;
+}
+
+.hero-text {
+    max-width: 55%;
+    animation: fadein 1.4s ease forwards;
+    opacity: 0;
+}
+
+.hero-text h1 {
+    font-size: 50px;
+    font-weight: 800;
+    line-height: 1.2;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.7);
+}
+
+.hero-text p {
+    margin-top: 20px;
+    color: #eaeaea;
+}
+
+/* LOGO DI KANAN */
+.hero-logo img {
+    width: 230px;
+    height: auto;
+    opacity: 0;
+    animation: fadeLogo 1.4s ease forwards;
+    filter: drop-shadow(0 4px 18px rgba(0,0,0,0.5));
+}
+
+@keyframes fadein {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeLogo {
+    from { opacity: 0; transform: translateX(40px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+
+/* Floating WA */
+.wa-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    transition: 0.3s;
+    z-index: 99;
+}
+
+.wa-btn img {
+    width: 32px;
+}
+
+.wa-btn:hover {
+    transform: scale(1.1);
+}
+</style>
+
+</body>
+</html>

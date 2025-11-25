@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMPN 12 TANGERANG</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #110dfc;
+            color: #fff;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            width: 100%;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 10;
+            background: rgba(0, 0, 0, 0.25);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 700;
+        }
+
+        .menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: #eee;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        
+
+        /* HERO */
+        .hero {
+    min-height: 100vh;
+    height: auto;
+    padding-top: 120px; /* biar ga ketutup navbar */
+    padding-bottom: 60px;
+
+            background: url("cover.jpeg") center/cover no-repeat;
+            position: relative;
+            display: flex;
+            align-items: center;
+            padding-left: 60px;
+            padding-right: 60px;
+            justify-content: space-between;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                120deg,
+                rgba(0, 0, 50, 0.75),
+                rgba(0, 0, 0, 0.6)
+            );
+            backdrop-filter: blur(2px);
+        }
+
+        .hero-text {
+            z-index: 2;
+            max-width: 50%;
+            animation: fadein 1.4s ease forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadein {
+            to { opacity: 1; transform: translateY(0); }
+            from { opacity: 0; transform: translateY(20px); }
+        }
+
+        .hero-text h1 {
+            font-size: 52px;
+            font-weight: 800;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.7);
+        }
+
+        .hero-text p {
+            margin-top: 20px;
+            color: #eaeaea;
+            font-size: 18px;
+        }
+
+        /* ILUSTRASI */
+        .education-illustration {
+            width: 360px;
+            height: 360px;
+            position: relative;
+            z-index: 3;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-14px); }
+            100% { transform: translateY(0px); }
+        }
+
+        
+
+        .edu-icon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 200px;
+            opacity: 0;
+            animation: fadeRight 1.2s forwards;
+            animation-delay: 0.8s;
+        }
+
+        @keyframes fadeRight {
+            from { opacity: 0; transform: translate(40px, -50%); }
+            to { opacity: 1; transform: translate(0, -50%); }
+        }
+
+        /* WA BUTTON */
+        .wa-btn {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+            transition: 0.3s;
+            z-index: 99;
+        }
+
+        .wa-btn img {
+            width: 32px;
+        }
+
+        .wa-btn:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">SMPN 12 Tangerang</div>
+    <ul class="menu">
+        <li><a href="indeks.html">Home</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="visi misi.html">Visi Misi</a></li>
+        <li><a href="organisasi.html">Organisasi</a></li>
+        <li><a href="prestasi.html">Prestasi</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-text">
+        <h1>Profil Sekolah</h1>
+
+        <p>
+            <strong>Nama Sekolah:</strong> SMPN 12 Kota Tangerang<br>
+            <strong>Alamat:</strong> Jl. Moch Toha KM 3,6 Periuk Kota Tangerang<br>
+            <strong>Telepon:</strong> 0215536708<br>
+            <strong>Email:</strong> smpn12tng@gmail.com<br>
+            <strong>Website:</strong> smpn12tangerangkota.sch.id
+        </p>
+
+        <p style="margin-top:15px;">
+            <strong>Sejarah Sekolah:</strong><br>
+            Sekolah ini didirikan pada tahun 1984 sebagai salah satu lembaga pendidikan
+            yang berkomitmen menyediakan layanan pendidikan berkualitas. Sejak berdiri,
+            SMPN 12 Kota Tangerang terus berkembang dalam fasilitas, prestasi, dan mutu akademik.
+        </p>
+
+        <p style="margin-top:15px;">
+            <strong>Fasilitas:</strong><br>
+            - Ruang kelas nyaman dengan teknologi pendukung<br>
+            - Perpustakaan lengkap dan modern<br>
+            - Laboratorium Sains & Komputer<br>
+            - Lapangan olahraga dan fasilitas pendukung lainnya
+        </p>
+
+        <p style="margin-top:15px;">
+            <strong>Program Akademik:</strong><br>
+            Kurikulum komprehensif berbasis kompetensi, ditambah program pengembangan diri
+            dan berbagai kegiatan ekstrakurikuler.
+        </p>
+
+        <p style="margin-top:15px;">
+            <strong>Prestasi:</strong><br>
+            Berbagai prestasi akademik dan non-akademik diraih hingga tingkat kota,
+            provinsi, dan nasional.
+        </p>
+
+        <p style="margin-top:15px;">
+            <strong>Guru dan Staf:</strong><br>
+            Guru-guru berpengalaman, berdedikasi, serta staf yang ramah dan profesional.
+        </p>
+
+        <p style="margin-top:15px;">
+            <strong>Kegiatan Ekstrakurikuler:</strong><br>
+            Terdapat 23 pilihan ekstrakurikuler untuk mengembangkan minat dan bakat siswa.
+        </p>
+    </div>
+
+    <!-- IKON LOGO SEKOLAH -->
+    <div class="education-illustration">
+        <div class="edu-bg-shape"></div>
+        <img class="edu-icon" src="logo transparan.png">
+    </div>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/6281218382050" class="wa-btn" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+</a>
+
+</body>
+</html>
